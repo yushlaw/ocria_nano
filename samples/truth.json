@@ -1,0 +1,323 @@
+{
+ "dpi": 200,
+ "invoice": {
+  "text": "Brightwater Lab Supply Co.\nINVOICE\n48 Foundry Lane, Unit 6\nEastmere, EM4 7QT\naccounts@brightwater-lab.example\nInvoice no.: BW-2025-00417\nIssue date: 14 March 2025\nDue date: 13 April 2025\nBill to\nDr. Helena Voss\nInstitute for Freshwater Research\n210 Mill Race Road\nThornbury, TB2 9LA\nShip to\nReceiving Dock B\nInstitute for Freshwater Research\nLakeside Campus, Gate 3\nThornbury, TB2 9LC\nNo.\nDescription\nQty\nUnit price\nAmount\n1\nBorosilicate beaker set, 5 pieces\n12\n38.50\n462.00\n2\nDigital pipette, 100-1000 uL\n4\n219.00\n876.00\n3\nNitrile gloves, box of 200 (size M)\n30\n14.95\n448.50\n4\npH buffer solution kit\n6\n27.40\n164.40\n5\nCentrifuge tubes 15 mL, pack of 500\n8\n64.25\n514.00\n6\nOn-site calibration service\n1\n350.00\n350.00\nSubtotal\n2,814.90\nShipping\n45.00\nTax (8.25%)\n232.23\nTotal due\n3,092.13\nPayment terms\nPayment is due within 30 days of the issue date. Please quote the invoice number on your remittance. Goods remain\nthe property of Brightwater Lab Supply Co. until paid in full.\nThank you for your order.",
+  "items": [
+   {
+    "no": 1,
+    "description": "Borosilicate beaker set, 5 pieces",
+    "qty": 12,
+    "unit_price": 38.5,
+    "amount": 462.0
+   },
+   {
+    "no": 2,
+    "description": "Digital pipette, 100-1000 uL",
+    "qty": 4,
+    "unit_price": 219.0,
+    "amount": 876.0
+   },
+   {
+    "no": 3,
+    "description": "Nitrile gloves, box of 200 (size M)",
+    "qty": 30,
+    "unit_price": 14.95,
+    "amount": 448.5
+   },
+   {
+    "no": 4,
+    "description": "pH buffer solution kit",
+    "qty": 6,
+    "unit_price": 27.4,
+    "amount": 164.4
+   },
+   {
+    "no": 5,
+    "description": "Centrifuge tubes 15 mL, pack of 500",
+    "qty": 8,
+    "unit_price": 64.25,
+    "amount": 514.0
+   },
+   {
+    "no": 6,
+    "description": "On-site calibration service",
+    "qty": 1,
+    "unit_price": 350.0,
+    "amount": 350.0
+   }
+  ],
+  "subtotal": 2814.9,
+  "shipping": 45.0,
+  "tax": 232.23,
+  "total": 3092.13
+ },
+ "report": {
+  "text": "Brightwater Environmental Trust\nReport No. 2025-14\nAlpine Lake Monitoring Program\nAnnual Field Report, Season 2025\nSummary\nBetween May and October the field team serviced 14 monitoring stations across three catchments.\nWater temperature, dissolved oxygen and turbidity were logged every 15 minutes, producing 1.24\nmillion readings with 98.6% uptime. Surface temperatures peaked at 17.8 degrees on 9 August, two\ndays earlier than in 2024.\nKey findings\nIce-off occurred 11 days earlier than the ten-year average.\nDissolved oxygen stayed above 7.5 mg/L at every station except Lower Tarn.\nTurbidity spikes followed each storm that brought more than 30 mm of rain.\nBattery failures dropped from 9 incidents to 2 after the solar retrofit.\nStation overview\nStation\nElevation (m)\nMean temp (C)\nMin DO (mg/L)\nUptime\nUpper Tarn\n2,310\n9.4\n8.1\n99.2%\nMirror Lake\n2,145\n11.2\n7.9\n98.8%\nGlacier Pond\n2,480\n6.7\n9.3\n97.5%\nLower Tarn\n1,890\n13.6\n6.8\n98.9%\nCedar Basin\n1,720\n14.9\n7.6\n99.4%\nNext steps\n1. Replace the two remaining lead-acid batteries before the first snowfall.\n2. Add a conductivity probe at Lower Tarn to trace the oxygen deficit.\n3. Publish the cleaned dataset under an open licence by 31 January.\nPage 3 of 12",
+  "table": [
+   [
+    "Upper Tarn",
+    "2,310",
+    "9.4",
+    "8.1",
+    "99.2%"
+   ],
+   [
+    "Mirror Lake",
+    "2,145",
+    "11.2",
+    "7.9",
+    "98.8%"
+   ],
+   [
+    "Glacier Pond",
+    "2,480",
+    "6.7",
+    "9.3",
+    "97.5%"
+   ],
+   [
+    "Lower Tarn",
+    "1,890",
+    "13.6",
+    "6.8",
+    "98.9%"
+   ],
+   [
+    "Cedar Basin",
+    "1,720",
+    "14.9",
+    "7.6",
+    "99.4%"
+   ]
+  ]
+ },
+ "polyglot": {
+  "text": "One page, eighteen languages\nThe archive holds 4,812 letters written between 1890 and 1914.\nOù est la bibliothèque ? Elle est fermée le dimanche, hélas.\nDie Straßenbahn fährt über die Brücke zum alten Schloss.\n¿Cuánto cuesta el billete de tren a Málaga mañana?\nW Szczebrzeszynie chrząszcz brzmi w trzcinie, a żółw śpi.\nŞu köşedeki çiçekçi dükkânı öğleden sonra açılıyor.\nTôi muốn một tách cà phê sữa đá, cảm ơn bạn rất nhiều.\nСъешь же ещё этих мягких французских булок да выпей чаю.\nЖебракують філософи при ґанку церкви в Гадячі.\nΗ βιβλιοθήκη ανοίγει στις εννέα το πρωί κάθε Δευτέρα.\n今天的天气很好，我们一起去公园散步吧。\n吾輩は猫である。名前はまだ無い。\n오늘 날씨가 참 좋네요. 같이 산책하러 갈까요?\nהספרייה נפתחת בשעה תשע בבוקר בכל יום שני\nتفتح المكتبة أبوابها في الساعة التاسعة صباحا\nԳրադարանը բացվում է առավոտյան ժամը իննին։\nბიბლიოთეკა იხსნება დილის ცხრა საათზე.\nห้องสมุดเปิดเก้าโมงเช้าทุกวันจันทร์",
+  "lines": [
+   {
+    "language": "English",
+    "script": "Latin",
+    "text": "The archive holds 4,812 letters written between 1890 and 1914.",
+    "bbox": [
+     190,
+     309,
+     1195,
+     342
+    ]
+   },
+   {
+    "language": "French",
+    "script": "Latin",
+    "text": "Où est la bibliothèque ? Elle est fermée le dimanche, hélas.",
+    "bbox": [
+     190,
+     395,
+     1117,
+     430
+    ]
+   },
+   {
+    "language": "German",
+    "script": "Latin",
+    "text": "Die Straßenbahn fährt über die Brücke zum alten Schloss.",
+    "bbox": [
+     190,
+     481,
+     1101,
+     508
+    ]
+   },
+   {
+    "language": "Spanish",
+    "script": "Latin",
+    "text": "¿Cuánto cuesta el billete de tren a Málaga mañana?",
+    "bbox": [
+     190,
+     567,
+     994,
+     602
+    ]
+   },
+   {
+    "language": "Polish",
+    "script": "Latin",
+    "text": "W Szczebrzeszynie chrząszcz brzmi w trzcinie, a żółw śpi.",
+    "bbox": [
+     190,
+     653,
+     1109,
+     688
+    ]
+   },
+   {
+    "language": "Turkish",
+    "script": "Latin",
+    "text": "Şu köşedeki çiçekçi dükkânı öğleden sonra açılıyor.",
+    "bbox": [
+     190,
+     739,
+     1010,
+     774
+    ]
+   },
+   {
+    "language": "Vietnamese",
+    "script": "Latin",
+    "text": "Tôi muốn một tách cà phê sữa đá, cảm ơn bạn rất nhiều.",
+    "bbox": [
+     190,
+     818,
+     1073,
+     860
+    ]
+   },
+   {
+    "language": "Russian",
+    "script": "Cyrillic",
+    "text": "Съешь же ещё этих мягких французских булок да выпей чаю.",
+    "bbox": [
+     190,
+     911,
+     1223,
+     946
+    ]
+   },
+   {
+    "language": "Ukrainian",
+    "script": "Cyrillic",
+    "text": "Жебракують філософи при ґанку церкви в Гадячі.",
+    "bbox": [
+     190,
+     997,
+     1026,
+     1032
+    ]
+   },
+   {
+    "language": "Greek",
+    "script": "Greek",
+    "text": "Η βιβλιοθήκη ανοίγει στις εννέα το πρωί κάθε Δευτέρα.",
+    "bbox": [
+     190,
+     1083,
+     1070,
+     1118
+    ]
+   },
+   {
+    "language": "Chinese",
+    "script": "Han",
+    "text": "今天的天气很好，我们一起去公园散步吧。",
+    "bbox": [
+     190,
+     1170,
+     931,
+     1209
+    ]
+   },
+   {
+    "language": "Japanese",
+    "script": "Kana + Han",
+    "text": "吾輩は猫である。名前はまだ無い。",
+    "bbox": [
+     190,
+     1249,
+     814,
+     1285
+    ]
+   },
+   {
+    "language": "Korean",
+    "script": "Hangul",
+    "text": "오늘 날씨가 참 좋네요. 같이 산책하러 갈까요?",
+    "bbox": [
+     190,
+     1343,
+     1003,
+     1379
+    ]
+   },
+   {
+    "language": "Hebrew",
+    "script": "Hebrew",
+    "text": "הספרייה נפתחת בשעה תשע בבוקר בכל יום שני",
+    "bbox": [
+     190,
+     1427,
+     913,
+     1463
+    ]
+   },
+   {
+    "language": "Arabic",
+    "script": "Arabic",
+    "text": "تفتح المكتبة أبوابها في الساعة التاسعة صباحا",
+    "bbox": [
+     190,
+     1507,
+     748,
+     1549
+    ]
+   },
+   {
+    "language": "Armenian",
+    "script": "Armenian",
+    "text": "Գրադարանը բացվում է առավոտյան ժամը իննին։",
+    "bbox": [
+     190,
+     1593,
+     1080,
+     1631
+    ]
+   },
+   {
+    "language": "Georgian",
+    "script": "Georgian",
+    "text": "ბიბლიოთეკა იხსნება დილის ცხრა საათზე.",
+    "bbox": [
+     190,
+     1679,
+     963,
+     1718
+    ]
+   },
+   {
+    "language": "Thai",
+    "script": "Thai",
+    "text": "ห้องสมุดเปิดเก้าโมงเช้าทุกวันจันทร์",
+    "bbox": [
+     190,
+     1769,
+     692,
+     1815
+    ]
+   }
+  ]
+ },
+ "receipt": {
+  "text": "HARBOUR STREET MARKET\n12 Quay Road, Port Ellery\nTel. 555-0142\nDate: 14/03/2025 Time: 18:42\nCashier: 07 Till: 3\nSourdough loaf 4.20\nOat milk 1L x2 5.98\nFree-range eggs (12) 3.75\nCherry tomatoes 500g 2.49\nOlive oil 750ml 8.90\nDark chocolate 70% 2.35\nGround coffee 250g 6.40\nSUBTOTAL 34.07\nVAT 5% 1.70\nTOTAL 35.77\nCARD ****4821 35.77\nThank you for shopping local!"
+ },
+ "prose": {
+  "text": "1. Harbour log\nThe survey vessel left harbour at 05:40 under a low overcast, carrying 14 crew and 2,300 litres of fresh\nwater. By noon the wind had backed to the north-west and the swell rose to nearly three metres. The\ncaptain reduced speed to 6 knots and ordered every hatch secured before the first sounding line was\nlowered.\n2. Rainfall summary\nRainfall for the quarter totalled 412 millimetres, well above the long-term mean of 305. The wettest\nday was 17 November, when 58 millimetres fell in under six hours and the lower meadow flooded.\nReservoir storage ended the period at 91% of capacity, its highest level since 2019.\n3. Calibration procedure\nTo calibrate the instrument, place the reference block on the stage and close the shutter. Wait 90\nseconds for the lamp to stabilise, then record five readings at intervals of 10 seconds. If the spread\nexceeds 0.4%, clean the lens with a dry cloth and repeat the procedure from the beginning.\n4. Printing works\nThe printing press at Marlow Lane ran continuously from 1902 until 1968, producing an estimated 40\nmillion pages. Its last foreman kept a notebook listing every breakdown, 1,206 in all, together with the\ncause and the time lost. Historians now regard the notebook as a unique record of industrial\nmaintenance.\n5. Library minutes\nMembers voted 27 to 9 in favour of extending the library's opening hours. From 1 March the reading\nroom will stay open until 21:00 on weekdays and until 17:30 on Saturdays. The additional staffing\ncost, estimated at 18,400 per year, will be met from the existing reserve fund.\n6. Museum acquisition\nThe museum acquired the collection in 1954 for the sum of 7,500 dollars. It comprises 312 glass\nnegatives, 45 albumen prints and a leather-bound ledger describing each exposure. Conservation work\nbegan last spring; so far 128 plates have been cleaned, scanned at 1,200 dpi and rehoused in acid-free\nsleeves.\n- 1 -"
+ },
+ "scanned_8p": {
+  "pages": [
+   "7. Sensor network\nEach sensor node draws about 38 milliwatts when transmitting and less than 1 milliwatt when\nasleep. With a 6,000 mAh battery and a reporting interval of 15 minutes, the expected service\nlife is close to four years. Nodes installed above 2,000 metres should be fitted with the\ninsulated enclosure.\n8. Harbour log\nThe survey vessel left harbour at 05:40 under a low overcast, carrying 14 crew and 2,300 litres\nof fresh water. By noon the wind had backed to the north-west and the swell rose to nearly\nthree metres. The captain reduced speed to 6 knots and ordered every hatch secured before\nthe first sounding line was lowered.\n9. Rainfall summary\nRainfall for the quarter totalled 412 millimetres, well above the long-term mean of 305. The\nwettest day was 17 November, when 58 millimetres fell in under six hours and the lower\nmeadow flooded. Reservoir storage ended the period at 91% of capacity, its highest level since\n2019.\n10. Calibration procedure\nTo calibrate the instrument, place the reference block on the stage and close the shutter. Wait\n90 seconds for the lamp to stabilise, then record five readings at intervals of 10 seconds. If the\nspread exceeds 0.4%, clean the lens with a dry cloth and repeat the procedure from the\nbeginning.\n11. Printing works\nThe printing press at Marlow Lane ran continuously from 1902 until 1968, producing an\nestimated 40 million pages. Its last foreman kept a notebook listing every breakdown, 1,206 in\nall, together with the cause and the time lost. Historians now regard the notebook as a unique\nrecord of industrial maintenance.\n12. Library minutes\nMembers voted 27 to 9 in favour of extending the library's opening hours. From 1 March the\nreading room will stay open until 21:00 on weekdays and until 17:30 on Saturdays. The\nadditional staffing cost, estimated at 18,400 per year, will be met from the existing reserve\nfund.\n- 2 -",
+   "13. Exercise trial\nDuring the trial, 240 volunteers were divided into three groups of equal size. The first group\nwalked 30 minutes a day, the second cycled for 20 minutes, and the third made no change to\ntheir routine. After 12 weeks, resting heart rate had fallen by 6.1 and 4.8 beats per minute in the\ntwo active groups.\n14. Sensor network\nEach sensor node draws about 38 milliwatts when transmitting and less than 1 milliwatt when\nasleep. With a 6,000 mAh battery and a reporting interval of 15 minutes, the expected service\nlife is close to four years. Nodes installed above 2,000 metres should be fitted with the insulated\nenclosure.\n15. Harbour log\nThe survey vessel left harbour at 05:40 under a low overcast, carrying 14 crew and 2,300 litres of\nfresh water. By noon the wind had backed to the north-west and the swell rose to nearly three\nmetres. The captain reduced speed to 6 knots and ordered every hatch secured before the first\nsounding line was lowered.\n16. Rainfall summary\nRainfall for the quarter totalled 412 millimetres, well above the long-term mean of 305. The\nwettest day was 17 November, when 58 millimetres fell in under six hours and the lower\nmeadow flooded. Reservoir storage ended the period at 91% of capacity, its highest level since\n2019.\n17. Calibration procedure\nTo calibrate the instrument, place the reference block on the stage and close the shutter. Wait\n90 seconds for the lamp to stabilise, then record five readings at intervals of 10 seconds. If the\nspread exceeds 0.4%, clean the lens with a dry cloth and repeat the procedure from the\nbeginning.\n18. Printing works\nThe printing press at Marlow Lane ran continuously from 1902 until 1968, producing an\nestimated 40 million pages. Its last foreman kept a notebook listing every breakdown, 1,206 in\nall, together with the cause and the time lost. Historians now regard the notebook as a unique\nrecord of industrial maintenance.\n- 3 -",
+   "19. Orchard notes\nThe orchard covers 37 hectares on a south-facing slope, planted mostly with late-ripening apples. Frost in\nApril destroyed roughly a fifth of the blossom, yet the harvest still reached 1,150 tonnes. Growers credit\nthe new wind machines, which raised night temperatures by up to 2.5 degrees during the coldest hours.\n20. Exercise trial\nDuring the trial, 240 volunteers were divided into three groups of equal size. The first group walked 30\nminutes a day, the second cycled for 20 minutes, and the third made no change to their routine. After 12\nweeks, resting heart rate had fallen by 6.1 and 4.8 beats per minute in the two active groups.\n21. Sensor network\nEach sensor node draws about 38 milliwatts when transmitting and less than 1 milliwatt when asleep.\nWith a 6,000 mAh battery and a reporting interval of 15 minutes, the expected service life is close to four\nyears. Nodes installed above 2,000 metres should be fitted with the insulated enclosure.\n22. Harbour log\nThe survey vessel left harbour at 05:40 under a low overcast, carrying 14 crew and 2,300 litres of fresh\nwater. By noon the wind had backed to the north-west and the swell rose to nearly three metres. The\ncaptain reduced speed to 6 knots and ordered every hatch secured before the first sounding line was\nlowered.\n23. Rainfall summary\nRainfall for the quarter totalled 412 millimetres, well above the long-term mean of 305. The wettest day\nwas 17 November, when 58 millimetres fell in under six hours and the lower meadow flooded. Reservoir\nstorage ended the period at 91% of capacity, its highest level since 2019.\n24. Calibration procedure\nTo calibrate the instrument, place the reference block on the stage and close the shutter. Wait 90\nseconds for the lamp to stabilise, then record five readings at intervals of 10 seconds. If the spread\nexceeds 0.4%, clean the lens with a dry cloth and repeat the procedure from the beginning.\n- 4 -",
+   "25. Admissions notice\nApplicants must submit two references, a certified copy of their diploma and a statement of\nno more than 800 words. Incomplete files will not be reviewed. Interviews are scheduled\nfor the week of 12 May, and successful candidates will be notified in writing within 10\nworking days.\n26. Orchard notes\nThe orchard covers 37 hectares on a south-facing slope, planted mostly with late-ripening\napples. Frost in April destroyed roughly a fifth of the blossom, yet the harvest still reached\n1,150 tonnes. Growers credit the new wind machines, which raised night temperatures by\nup to 2.5 degrees during the coldest hours.\n27. Exercise trial\nDuring the trial, 240 volunteers were divided into three groups of equal size. The first group\nwalked 30 minutes a day, the second cycled for 20 minutes, and the third made no change\nto their routine. After 12 weeks, resting heart rate had fallen by 6.1 and 4.8 beats per\nminute in the two active groups.\n28. Sensor network\nEach sensor node draws about 38 milliwatts when transmitting and less than 1 milliwatt\nwhen asleep. With a 6,000 mAh battery and a reporting interval of 15 minutes, the\nexpected service life is close to four years. Nodes installed above 2,000 metres should be\nfitted with the insulated enclosure.\n29. Harbour log\nThe survey vessel left harbour at 05:40 under a low overcast, carrying 14 crew and 2,300\nlitres of fresh water. By noon the wind had backed to the north-west and the swell rose to\nnearly three metres. The captain reduced speed to 6 knots and ordered every hatch\nsecured before the first sounding line was lowered.\n30. Rainfall summary\nRainfall for the quarter totalled 412 millimetres, well above the long-term mean of 305. The\nwettest day was 17 November, when 58 millimetres fell in under six hours and the lower\nmeadow flooded. Reservoir storage ended the period at 91% of capacity, its highest level\nsince 2019.\n- 5 -",
+   "31. Port records\nRecords from the old customs house show that 418 ships cleared the port in 1887, almost double the\nfigure for 1879. Timber, salt fish and wool made up most of the outbound cargo, while coal and\nmachine parts dominated imports. A single clerk, paid 62 pounds a year, copied every manifest by\nhand.\n32. Admissions notice\nApplicants must submit two references, a certified copy of their diploma and a statement of no more\nthan 800 words. Incomplete files will not be reviewed. Interviews are scheduled for the week of 12\nMay, and successful candidates will be notified in writing within 10 working days.\n33. Orchard notes\nThe orchard covers 37 hectares on a south-facing slope, planted mostly with late-ripening apples. Frost\nin April destroyed roughly a fifth of the blossom, yet the harvest still reached 1,150 tonnes. Growers\ncredit the new wind machines, which raised night temperatures by up to 2.5 degrees during the coldest\nhours.\n34. Exercise trial\nDuring the trial, 240 volunteers were divided into three groups of equal size. The first group walked 30\nminutes a day, the second cycled for 20 minutes, and the third made no change to their routine. After\n12 weeks, resting heart rate had fallen by 6.1 and 4.8 beats per minute in the two active groups.\n35. Sensor network\nEach sensor node draws about 38 milliwatts when transmitting and less than 1 milliwatt when asleep.\nWith a 6,000 mAh battery and a reporting interval of 15 minutes, the expected service life is close to\nfour years. Nodes installed above 2,000 metres should be fitted with the insulated enclosure.\n36. Harbour log\nThe survey vessel left harbour at 05:40 under a low overcast, carrying 14 crew and 2,300 litres of fresh\nwater. By noon the wind had backed to the north-west and the swell rose to nearly three metres. The\ncaptain reduced speed to 6 knots and ordered every hatch secured before the first sounding line was\nlowered.\n- 6 -",
+   "37. Bridge works\nThe bridge was closed for 11 weeks while engineers replaced 64 corroded hangers and\nresurfaced the deck. Traffic was diverted along the river road, adding an average of 23 minutes\nto each crossing. Although the work finished 9 days late, the final cost came in 3% under the\napproved budget.\n38. Port records\nRecords from the old customs house show that 418 ships cleared the port in 1887, almost\ndouble the figure for 1879. Timber, salt fish and wool made up most of the outbound cargo,\nwhile coal and machine parts dominated imports. A single clerk, paid 62 pounds a year, copied\nevery manifest by hand.\n39. Admissions notice\nApplicants must submit two references, a certified copy of their diploma and a statement of no\nmore than 800 words. Incomplete files will not be reviewed. Interviews are scheduled for the\nweek of 12 May, and successful candidates will be notified in writing within 10 working days.\n40. Orchard notes\nThe orchard covers 37 hectares on a south-facing slope, planted mostly with late-ripening\napples. Frost in April destroyed roughly a fifth of the blossom, yet the harvest still reached\n1,150 tonnes. Growers credit the new wind machines, which raised night temperatures by up to\n2.5 degrees during the coldest hours.\n41. Exercise trial\nDuring the trial, 240 volunteers were divided into three groups of equal size. The first group\nwalked 30 minutes a day, the second cycled for 20 minutes, and the third made no change to\ntheir routine. After 12 weeks, resting heart rate had fallen by 6.1 and 4.8 beats per minute in the\ntwo active groups.\n42. Sensor network\nEach sensor node draws about 38 milliwatts when transmitting and less than 1 milliwatt when\nasleep. With a 6,000 mAh battery and a reporting interval of 15 minutes, the expected service\nlife is close to four years. Nodes installed above 2,000 metres should be fitted with the\ninsulated enclosure.\n- 7 -",
+   "43. Museum acquisition\nThe museum acquired the collection in 1954 for the sum of 7,500 dollars. It comprises 312 glass\nnegatives, 45 albumen prints and a leather-bound ledger describing each exposure.\nConservation work began last spring; so far 128 plates have been cleaned, scanned at 1,200 dpi\nand rehoused in acid-free sleeves.\n44. Bridge works\nThe bridge was closed for 11 weeks while engineers replaced 64 corroded hangers and\nresurfaced the deck. Traffic was diverted along the river road, adding an average of 23 minutes\nto each crossing. Although the work finished 9 days late, the final cost came in 3% under the\napproved budget.\n45. Port records\nRecords from the old customs house show that 418 ships cleared the port in 1887, almost double\nthe figure for 1879. Timber, salt fish and wool made up most of the outbound cargo, while coal\nand machine parts dominated imports. A single clerk, paid 62 pounds a year, copied every\nmanifest by hand.\n46. Admissions notice\nApplicants must submit two references, a certified copy of their diploma and a statement of no\nmore than 800 words. Incomplete files will not be reviewed. Interviews are scheduled for the\nweek of 12 May, and successful candidates will be notified in writing within 10 working days.\n47. Orchard notes\nThe orchard covers 37 hectares on a south-facing slope, planted mostly with late-ripening\napples. Frost in April destroyed roughly a fifth of the blossom, yet the harvest still reached 1,150\ntonnes. Growers credit the new wind machines, which raised night temperatures by up to 2.5\ndegrees during the coldest hours.\n48. Exercise trial\nDuring the trial, 240 volunteers were divided into three groups of equal size. The first group\nwalked 30 minutes a day, the second cycled for 20 minutes, and the third made no change to\ntheir routine. After 12 weeks, resting heart rate had fallen by 6.1 and 4.8 beats per minute in the\ntwo active groups.\n- 8 -",
+   "49. Library minutes\nMembers voted 27 to 9 in favour of extending the library's opening hours. From 1 March the reading\nroom will stay open until 21:00 on weekdays and until 17:30 on Saturdays. The additional staffing cost,\nestimated at 18,400 per year, will be met from the existing reserve fund.\n50. Museum acquisition\nThe museum acquired the collection in 1954 for the sum of 7,500 dollars. It comprises 312 glass\nnegatives, 45 albumen prints and a leather-bound ledger describing each exposure. Conservation work\nbegan last spring; so far 128 plates have been cleaned, scanned at 1,200 dpi and rehoused in acid-free\nsleeves.\n51. Bridge works\nThe bridge was closed for 11 weeks while engineers replaced 64 corroded hangers and resurfaced the\ndeck. Traffic was diverted along the river road, adding an average of 23 minutes to each crossing.\nAlthough the work finished 9 days late, the final cost came in 3% under the approved budget.\n52. Port records\nRecords from the old customs house show that 418 ships cleared the port in 1887, almost double the\nfigure for 1879. Timber, salt fish and wool made up most of the outbound cargo, while coal and machine\nparts dominated imports. A single clerk, paid 62 pounds a year, copied every manifest by hand.\n53. Admissions notice\nApplicants must submit two references, a certified copy of their diploma and a statement of no more\nthan 800 words. Incomplete files will not be reviewed. Interviews are scheduled for the week of 12 May,\nand successful candidates will be notified in writing within 10 working days.\n54. Orchard notes\nThe orchard covers 37 hectares on a south-facing slope, planted mostly with late-ripening apples. Frost in\nApril destroyed roughly a fifth of the blossom, yet the harvest still reached 1,150 tonnes. Growers credit\nthe new wind machines, which raised night temperatures by up to 2.5 degrees during the coldest hours.\n- 9 -"
+  ]
+ },
+ "mixed": {
+  "kinds": [
+   "digital",
+   "scanned",
+   "digital",
+   "scanned"
+  ]
+ }
+}
